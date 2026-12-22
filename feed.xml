@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-22 04:57">
+<yml_catalog date="2026-12-22 15:27">
   <shop>
     <name>Savent</name>
     <company>Savent</company>
@@ -2711,7 +2711,7 @@
       </offer>
       <offer id="29" available="true">
         <url>https://savent.ua/ghnuchki-ruchky-dlia-chyshchennia/ghnuchka-ruchka-palka-dlia-chyshchennia-dymokhodu-savent-1-m/</url>
-        <price>172</price>
+        <price>164</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://savent.ua/upload/catalog/100/29/s_2_palki_4.jpg</picture>
@@ -2746,7 +2746,7 @@
       </offer>
       <offer id="30" available="true">
         <url>https://savent.ua/ghnuchki-ruchky-dlia-chyshchennia/ghnuchka-ruchka-palka-dlia-chyshchennia-dymokhodu-savent-14-m/</url>
-        <price>225</price>
+        <price>214</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://savent.ua/upload/catalog/100/30/s_1_palki_4.jpg</picture>
@@ -2781,7 +2781,7 @@
       </offer>
       <offer id="31" available="true">
         <url>https://savent.ua/ghnuchki-ruchky-dlia-chyshchennia/komplekt-hnuchkykh-ruchok-palok-dlia-chyshchennia-dymokhodu-savent-1-m-x-6-sht/</url>
-        <price>1020</price>
+        <price>969</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://savent.ua/upload/catalog/100/31/s_1_img_4148_copy.jpg</picture>
@@ -2813,7 +2813,7 @@
       </offer>
       <offer id="32" available="true">
         <url>https://savent.ua/ghnuchki-ruchky-dlia-chyshchennia/komplekt-hnuchkykh-ruchok-palok-dlia-chyshchennia-dymokhodu-savent-14-m-x-6-sht/</url>
-        <price>1320</price>
+        <price>1254</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://savent.ua/upload/catalog/100/32/s_1_img_4148_copy.jpg</picture>
@@ -2965,7 +2965,7 @@
       </offer>
       <offer id="63" available="true">
         <url>https://savent.ua/ghnuchki-ruchky-dlia-chyshchennia/universalnyi-nabir-dlia-chyshchennia-dymokhodu-savent/</url>
-        <price>1298</price>
+        <price>1234</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://savent.ua/upload/catalog/100/63/s_1_sava5548_1_i.jpg</picture>
