@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-28 03:59">
+<yml_catalog date="2026-12-28 12:52">
   <shop>
     <name>Savent</name>
     <company>Savent</company>
@@ -3961,7 +3961,7 @@
         <param name="Вага, г">180</param>
         <param name="Країна-виробник">Україна</param>
       </offer>
-      <offer id="81" available="true">
+      <offer id="81" available="false">
         <url>https://savent.ua/rotorna-chystka-dymokhodiv/perekhidnyk-dlia-dryli-do-naboru-savent-turbo-pro/</url>
         <price>270</price>
         <currencyId>UAH</currencyId>
